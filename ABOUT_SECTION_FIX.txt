@@ -1,0 +1,5 @@
+ABOUT SECTION FIX
+
+This version replaces the large logo image/background in the About section with a CSS-made architectural illustration panel (stylized building blocks, windows, skyline-like scene, red/black/silver accents and feature labels). The D.S. Developers logo remains only in the site header. The original About text and other site sections are retained.
+
+If your browser still shows the old logo panel, extract this ZIP into a NEW folder and run the server from that folder; do not use the previous project folder/tab.

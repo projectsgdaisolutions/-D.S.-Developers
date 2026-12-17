@@ -1,0 +1,13 @@
+FINAL CLIENT UPDATE SUMMARY
+- Removed GHR Titania from Group & Associated Companies.
+- Bhairavnath Apartment is NOT listed as a completed project; it was unconfirmed and has been removed.
+- Nigdi names are presented in a separate Nigdi projects card, not added to the approved main Pimpri-Chinchwad completed list.
+- About D.S. Developers: removed the large logo photo panel only and replaced it with a custom architectural UI panel.
+- Header logo remains in the website header.
+- Existing About text, sections, contact details and supplied project renders are retained.
+
+
+Pune region update (16 Dec 2026): Added 'Pimpri-Chinchwad and the wider Pune region' to the homepage hero description and Completed Projects introduction. Existing project names, images, branding, and About section were preserved.
+
+
+Header logo update (16 Dec 2026): Replaced only the top-left header logo with the supplied glossy DS Developers transparent-background logo. Existing header layout, footer logo, site sections, and Pune-region text were preserved.
